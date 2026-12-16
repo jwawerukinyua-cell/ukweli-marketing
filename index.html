@@ -1049,7 +1049,7 @@ footer a,.fine a,.privacy summary,.plan-more{display:inline-block;padding-block:
           <ul class="leak-list" id="instantList"></ul>
         </div>
         <div class="ai" id="aiBox" hidden>
-          <p class="label">AI report</p>
+          <p class="label" id="aiLabel">Full report</p>
           <div id="aiBody"></div>
         </div>
         <div class="out" id="out" hidden>
@@ -1218,7 +1218,7 @@ footer a,.fine a,.privacy summary,.plan-more{display:inline-block;padding-block:
       li.appendChild(box);
       ul.appendChild(li);
     });
-    if (!list.length) ul.appendChild(el("li", null, "Nothing obvious leaked from your answers. The fuller AI report may still find more."));
+    if (!list.length) ul.appendChild(el("li", null, "Nothing obvious leaked from your answers. A fuller check by hand may still find more."));
   }
 
   function buildMessage(f, list){
@@ -1282,7 +1282,7 @@ footer a,.fine a,.privacy summary,.plan-more{display:inline-block;padding-block:
     var box = $("aiBox"), body = $("aiBody");
     box.hidden = false;
     body.textContent = "";
-    body.appendChild(el("p", null, "An AI assistant is reading your answers" + (f.website ? " and scanning your website" : "") + ". This takes up to a minute."));
+    body.appendChild(el("p", null, "Sending your request" + (f.website ? " and website" : "") + ". One moment."));
     return fetch(LEAK_API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(f) })
       .then(function(res){
         return res.json().catch(function(){ return {}; }).then(function(data){
@@ -1293,6 +1293,7 @@ footer a,.fine a,.privacy summary,.plan-more{display:inline-block;padding-block:
       .then(function(data){
         if (data.manual){
           body.textContent = "";
+          if ($("aiLabel")) $("aiLabel").textContent = "Request received";
           body.appendChild(el("p", null, "Thank you. Your request has been sent to me (reference " + data.id + "). I will go through your business myself and send your full leak check on the number you gave, usually within 24 hours."));
           return;
         }
