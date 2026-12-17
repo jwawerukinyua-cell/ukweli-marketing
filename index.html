@@ -301,6 +301,9 @@ html{scroll-padding-top:84px}
 .btn:hover{transform:translateY(-2px)}
 .btn.ghost{background:transparent;color:var(--link);border-color:var(--link)}
 .btn.small{padding:11px 16px;font-size:.95rem}
+.leak-story{max-width:42em;margin:0 0 28px;padding-left:16px;border-left:3px solid #BB0000;font-size:1.05rem;line-height:1.6;color:var(--fg)}
+.leak-cta{margin-top:32px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.leak-cta p{max-width:36em;color:var(--muted)}
 .btn.red{background:#BB0000;border-color:#BB0000;color:#FFFFFF}
 .btn.red:hover{background:#8F0000;border-color:#8F0000}
 
@@ -553,6 +556,7 @@ footer a,.fine a,.privacy summary,.plan-more{display:inline-block;padding-block:
         <h2>Where the money leaks</h2>
         <p>Most businesses in Kenya do not have a demand problem. They have a handling problem. Three leaks show up almost every time.</p>
       </div>
+      <p class="leak-story">A tap that drips looks harmless. One drip at a time, it costs you a little. Left for months, it costs you the water bill, a stained wall and a ruined floor, and the repair is far bigger than the washer would have been. A business leaks the same way: a message answered too late, a booking lost in a long chat, a customer who could not find proof you are real. Each one is small. Together they are your month.</p>
       <div class="leaks">
         <div><h3>Replies that wait</h3><p>A customer messages three businesses. The one that answers first usually gets the booking. If you reply after the job, you replied to nobody.</p></div>
         <div><h3>Booking by back and forth</h3><p>"What time are you free?" "Is Thursday okay?" Ten messages later, the customer has gone cold. A booking grid settles it in one tap.</p></div>
@@ -567,6 +571,10 @@ footer a,.fine a,.privacy summary,.plan-more{display:inline-block;padding-block:
           <p>Someone who asks if a thing is in stock is often ready to buy. A slow answer is the leak I look for first.</p>
         </figcaption>
       </figure>
+      <div class="leak-cta">
+        <p>It takes about two minutes and it is free. You get a first read straight away, and I go through the rest myself.</p>
+        <a class="btn red" href="#leak-check">Check where yours leaks</a>
+      </div>
     </section>
 
     <section class="block" id="build">
