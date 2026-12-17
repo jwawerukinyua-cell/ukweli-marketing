@@ -3,7 +3,7 @@
 > Phone-shot video content, websites and booking flows for businesses in Kenya, run by Mfalme Ukweli (James Waweru Kinyua). One person does the work, with no account manager in between.
 
 ## What is offered
-- Content Sprint: 45 phone videos over 30 days (3 videos every 2 days), shot in a few batches, then cut, captioned and scheduled. The videographer is not at the business every day.
+- Content Sprint: 45 phone videos over 30 days (3 videos every 2 days, each 10 to 60 seconds), shot in a few batches, then cut, captioned and scheduled. The videographer is not at the business every day.
 - Starter website: a one page site that loads fast on a phone, with a WhatsApp booking button and a Google Business profile.
 - Booking Engine: a website with a live booking grid, payment step, automated confirmations and reminders.
 - Growth: monthly videos, a managed ad campaign, WhatsApp set up to sell, a one page report and a monthly call.
